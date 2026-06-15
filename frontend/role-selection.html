@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Login Type</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#2563eb);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    text-align:center;
+    color:white;
+}
+
+h1{
+    margin-bottom:10px;
+    font-size:40px;
+}
+
+h2{
+    margin-bottom:50px;
+    color:#e5e7eb;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:35px;
+    cursor:pointer;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.25);
+}
+
+.icon{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.role{
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.desc{
+    line-height:1.6;
+}
+
+.back{
+    margin-top:40px;
+}
+
+.back button{
+    width:auto;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="collegeName">
+        Welcome
+    </h1>
+
+    <h2>Choose Your Login Type</h2>
+
+    <div class="cards">
+
+        <div class="card" onclick="studentLogin()">
+            <div class="icon">🎓</div>
+            <div class="role">Student</div>
+            <div class="desc">
+                Register for events and manage participation.
+            </div>
+        </div>
+
+        <div class="card" onclick="organizerLogin()">
+            <div class="icon">📅</div>
+            <div class="role">Organizer</div>
+            <div class="desc">
+                Create and manage college events.
+            </div>
+        </div>
+
+        <div class="card" onclick="adminLogin()">
+            <div class="icon">⚙️</div>
+            <div class="role">Admin</div>
+            <div class="desc">
+                Manage users, reports and system settings.
+            </div>
+        </div>
+
+    </div>
+
+    <div class="back">
+        <button onclick="goBack()">
+            ← Change College
+        </button>
+    </div>
+
+</div>
+
+<script>
+
+const college =
+localStorage.getItem("selectedCollege");
+
+if(college){
+    document.getElementById("collegeName").innerHTML =
+    "Welcome to " + college;
+}
+
+function studentLogin(){
+    window.location.href =
+    "student-login.html";
+}
+
+function organizerLogin(){
+    window.location.href =
+    "organizer-login.html";
+}
+
+function adminLogin(){
+    window.location.href =
+    "admin-login.html";
+}
+
+function goBack(){
+    window.location.href =
+    "index.html";
+}
+
+</script>
+
+</body>
+</html>

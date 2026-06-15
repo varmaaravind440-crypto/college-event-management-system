@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Events</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>CampusEvents</h2>
+
+        <ul>
+            <li><a href="organizer-dashboard.html">📊 Dashboard</a></li>
+
+            <li><a href="create-event.html">➕ Create Event</a></li>
+
+            <li><a href="manage-events.html">📅 Manage Events</a></li>
+
+            <li><a href="registrations.html">📝 Registrations</a></li>
+
+                <li><a href="payment-verification.html">💳 Payment Verification</a></li>
+
+            <li><a href="attendance.html">✅ Attendance</a></li>
+
+            <li><a href="reports.html">📈 Reports</a></li>
+
+            <li><a href="profile.html">👤 Profile</a></li>
+
+            <li><a href="index.html">🚪 Logout</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-content">
+
+        <h1>Manage Events</h1>
+
+        <div class="manage-events-table">
+
+            <table>
+
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Registrations</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+
+                <tr>
+                    <td>AI Workshop</td>
+                    <td>20 June 2026</td>
+                    <td>120</td>
+                    <td><span class="status-open">Open</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Hackathon</td>
+                    <td>25 June 2026</td>
+                    <td>250</td>
+                    <td><span class="status-open">Open</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Cultural Fest</td>
+                    <td>30 June 2026</td>
+                    <td>500</td>
+                    <td><span class="status-closed">Closed</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Login | CampusEvents</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#2563eb);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    text-align:center;
+    color:white;
+}
+
+.main-title{
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.sub-title{
+    font-size:22px;
+    color:#e5e7eb;
+    margin-bottom:50px;
+}
+
+.login-wrapper{
+    display:flex;
+    justify-content:center;
+}
+
+.login-card{
+    width:500px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:30px;
+    padding:45px;
+}
+
+.icon{
+    font-size:90px;
+    margin-bottom:15px;
+}
+
+.login-title{
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+input{
+    width:100%;
+    padding:16px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+}
+
+.login-btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    background:white;
+    color:#4f46e5;
+}
+
+.back-btn{
+    margin-top:30px;
+    padding:12px 30px;
+    background:white;
+    color:#4f46e5;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="main-title">Campus Events</h1>
+    <p class="sub-title">College Event Management System</p>
+
+    <div class="login-wrapper">
+
+        <div class="login-card">
+
+            <div class="icon">⚙️</div>
+
+            <h2 class="login-title">Admin Login</h2>
+
+            <form action="../backend/admin-login.php" method="POST">
+
+                <!-- ✅ FIXED: name=email -->
+                <input type="email" name="email" placeholder="Admin Email" required>
+
+                <input type="password" name="password" placeholder="Password" required>
+
+                <button type="submit" class="login-btn">Login</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="history.back()">← Back</button>
+
+</div>
+
+</body>
+</html>
